@@ -11,4 +11,4 @@
 | :---         |     :---------:      |          ---: |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
-| USB2.0   | Maxtor One Touch (powered hdd) | Crashes on load, can not save regional.db.  |
+| USB2.0   | Maxtor One Touch 250GB (powered hdd) | Crashes on load, can not save regional.db.  |
