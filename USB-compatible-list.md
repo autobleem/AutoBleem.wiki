@@ -2,6 +2,7 @@
 | Type | Brand | Right-aligned |
 | :---         |     :---------:      |          ---: |
 | USB2.0   | Sandisk Cruzer Blade 16GB    |    |
+| USB2.0   | Sandisk Cruzer Blade 64GB    |    |
 | USB2.0   | Sandisk Cruzer Switch 8GB    |    |
 
 ## # Not Compatible
@@ -10,3 +11,4 @@
 | :---         |     :---------:      |          ---: |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
+| USB2.0   | Maxtor One Touch (powered hdd) | Crashes on load, can not save regional.db |
