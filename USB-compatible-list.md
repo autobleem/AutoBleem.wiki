@@ -7,7 +7,7 @@
 
 ## # Not Compatible
 
-| Type | Brand | Right-aligned |
+| Type | Brand | Notes |
 | :---         |     :---------:      |          ---: |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
 | USB2.0   | Intenso Micro Line 32GB    | (More info)    |
