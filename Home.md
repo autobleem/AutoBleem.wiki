@@ -1,1 +1,1 @@
-Welcome to the cbleemsync wiki!
+Welcome to the AutoBleem wiki!
