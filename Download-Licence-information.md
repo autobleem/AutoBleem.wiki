@@ -33,6 +33,10 @@ More info: https://doc.dl.playstation.net/doc/psclassic-oss/PCSX_ReARMed.html
 Licence: MIT / GPL / non-commercial
 More info: https://docs.libretro.com/tech/licenses/
 
+**libVorbis/libOgg**
+Licence: LGPL
+More info: https://www.xiph.org/
+
 **SDL2 library** 
 (The software does not distribute any binaries however it links in runtime to SDL2 provided in the Linux firmware)
 Licence: zlib license
