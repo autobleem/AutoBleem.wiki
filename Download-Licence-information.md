@@ -34,7 +34,7 @@ Licence: MIT / GPL / non-commercial
 More info: https://docs.libretro.com/tech/licenses/
 
 **libVorbis/libOgg**
-Licence: LGPL
+Licence: BSD
 More info: https://www.xiph.org/
 
 **SDL2 library** 
