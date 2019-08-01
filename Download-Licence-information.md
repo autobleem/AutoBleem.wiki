@@ -45,3 +45,7 @@ More info: https://www.libsdl.org/license.php
 **JSON for Modern C++/fifo_map**
 Licence: MIT
 More info: Niels Lohmann - https://nlohmann.github.io/json/
+
+** PSX Memory Card Manager*** (fragments)
+Licence: GPLv3
+https://github.com/raphnet/psxmemcardmgr
