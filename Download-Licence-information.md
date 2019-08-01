@@ -41,3 +41,7 @@ More info: https://www.xiph.org/
 (The software does not distribute any binaries however it links in runtime to SDL2 provided in the Linux firmware)
 Licence: zlib license
 More info: https://www.libsdl.org/license.php
+
+**JSON for Modern C++**
+Licence: MIT
+More info: https://nlohmann.github.io/json/
