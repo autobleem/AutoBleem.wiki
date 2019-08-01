@@ -42,6 +42,6 @@ More info: https://www.xiph.org/
 Licence: zlib license
 More info: https://www.libsdl.org/license.php
 
-**JSON for Modern C++**
+**JSON for Modern C++/fifo_map**
 Licence: MIT
-More info: https://nlohmann.github.io/json/
+More info: Niels Lohmann - https://nlohmann.github.io/json/
