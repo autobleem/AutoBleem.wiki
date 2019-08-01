@@ -46,6 +46,6 @@ More info: https://www.libsdl.org/license.php
 Licence: MIT
 More info: Niels Lohmann - https://nlohmann.github.io/json/
 
-** PSX Memory Card Manager*** (fragments)
+**PSX Memory Card Manager** (fragments)
 Licence: GPLv3
 https://github.com/raphnet/psxmemcardmgr
